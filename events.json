@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-12T16:33:28Z",
+  "updated": "2026-12-12T17:02:47Z",
   "city": "Hamburg",
   "events": [
     {
@@ -954,6 +954,403 @@
         "indoor"
       ],
       "url": "https://epassi.de/studio-finden?lat=53.57&lng=10&zoom=11&tags=racket-sports"
+    },
+    {
+      "id": "epassi-fit-popeye",
+      "title": "Work out together at Popeye Fitness",
+      "permanent": true,
+      "place": "Borgfelde · epassi",
+      "tags": [
+        "epassi",
+        "fitness",
+        "gym",
+        "training",
+        "workout",
+        "sport"
+      ],
+      "url": "https://epassi.de/studio-finden?lat=53.57&lng=10&zoom=11&tags=gym"
+    },
+    {
+      "id": "epassi-fit-privategym",
+      "title": "Book a private gym for two",
+      "permanent": true,
+      "place": "Borgfelde · epassi",
+      "tags": [
+        "epassi",
+        "fitness",
+        "gym",
+        "training",
+        "workout",
+        "sport",
+        "private",
+        "privat"
+      ],
+      "url": "https://epassi.de/studio-finden?lat=53.57&lng=10&zoom=11&tags=gym"
+    },
+    {
+      "id": "epassi-fit-hammergym",
+      "title": "Lift together at Hammer Gym",
+      "permanent": true,
+      "place": "Hammerbrook · epassi",
+      "tags": [
+        "epassi",
+        "fitness",
+        "gym",
+        "training",
+        "workout",
+        "sport",
+        "kraft",
+        "strength"
+      ],
+      "url": "https://epassi.de/studio-finden?lat=53.57&lng=10&zoom=11&tags=gym"
+    },
+    {
+      "id": "epassi-fit-berlinertor",
+      "title": "Classes at the sportspaß Center Berliner Tor",
+      "permanent": true,
+      "place": "St. Georg · epassi",
+      "tags": [
+        "epassi",
+        "fitness",
+        "gym",
+        "training",
+        "workout",
+        "sport",
+        "kurse",
+        "classes"
+      ],
+      "url": "https://epassi.de/studio-finden?lat=53.57&lng=10&zoom=11&tags=gym"
+    },
+    {
+      "id": "epassi-fit-cleverfit",
+      "title": "Work out together at clever fit",
+      "permanent": true,
+      "place": "Rothenburgsort · epassi",
+      "tags": [
+        "epassi",
+        "fitness",
+        "gym",
+        "training",
+        "workout",
+        "sport"
+      ],
+      "url": "https://epassi.de/studio-finden?lat=53.57&lng=10&zoom=11&tags=gym"
+    },
+    {
+      "id": "epassi-fit-tayo-outdoor",
+      "title": "Outdoor power training at Tayo Sport",
+      "permanent": true,
+      "place": "Rothenburgsort · epassi",
+      "tags": [
+        "epassi",
+        "fitness",
+        "gym",
+        "training",
+        "workout",
+        "sport",
+        "outdoor",
+        "draussen"
+      ],
+      "url": "https://epassi.de/studio-finden?lat=53.57&lng=10&zoom=11&tags=gym"
+    },
+    {
+      "id": "epassi-fit-caprice",
+      "title": "Work out together at Caprice Fitness Club",
+      "permanent": true,
+      "place": "Billstedt · epassi",
+      "tags": [
+        "epassi",
+        "fitness",
+        "gym",
+        "training",
+        "workout",
+        "sport"
+      ],
+      "url": "https://epassi.de/studio-finden?lat=53.57&lng=10&zoom=11&tags=gym"
+    },
+    {
+      "id": "epassi-fit-arca",
+      "title": "Training session at Arca",
+      "permanent": true,
+      "place": "Eilbek · epassi",
+      "tags": [
+        "epassi",
+        "fitness",
+        "gym",
+        "training",
+        "workout",
+        "sport"
+      ],
+      "url": "https://epassi.de/studio-finden?lat=53.57&lng=10&zoom=11&tags=gym"
+    },
+    {
+      "id": "epassi-fit-onstage",
+      "title": "Dance class together at ON STAGE",
+      "permanent": true,
+      "place": "Eilbek · epassi",
+      "tags": [
+        "epassi",
+        "fitness",
+        "gym",
+        "training",
+        "workout",
+        "sport",
+        "dance",
+        "tanzen",
+        "tanz",
+        "kurs"
+      ],
+      "url": "https://epassi.de/studio-finden?lat=53.57&lng=10&zoom=11&tags=gym"
+    },
+    {
+      "id": "epassi-fit-friendship",
+      "title": "Work out together at Friendship Gym",
+      "permanent": true,
+      "place": "Wandsbek · epassi",
+      "tags": [
+        "epassi",
+        "fitness",
+        "gym",
+        "training",
+        "workout",
+        "sport"
+      ],
+      "url": "https://epassi.de/studio-finden?lat=53.57&lng=10&zoom=11&tags=gym"
+    },
+    {
+      "id": "epassi-fit-easyfitness",
+      "title": "Work out together at EASYFITNESS",
+      "permanent": true,
+      "place": "Wandsbek · epassi",
+      "tags": [
+        "epassi",
+        "fitness",
+        "gym",
+        "training",
+        "workout",
+        "sport"
+      ],
+      "url": "https://epassi.de/studio-finden?lat=53.57&lng=10&zoom=11&tags=gym"
+    },
+    {
+      "id": "epassi-fit-sportsclub-wandsbek",
+      "title": "Fitness and friends at Sports Club Wandsbek",
+      "permanent": true,
+      "place": "Wandsbek · epassi",
+      "tags": [
+        "epassi",
+        "fitness",
+        "gym",
+        "training",
+        "workout",
+        "sport"
+      ],
+      "url": "https://epassi.de/studio-finden?lat=53.57&lng=10&zoom=11&tags=gym"
+    },
+    {
+      "id": "epassi-fit-fitnessland",
+      "title": "Work out together at FITNESSLAND",
+      "permanent": true,
+      "place": "Barmbek-Süd · epassi",
+      "tags": [
+        "epassi",
+        "fitness",
+        "gym",
+        "training",
+        "workout",
+        "sport"
+      ],
+      "url": "https://epassi.de/studio-finden?lat=53.57&lng=10&zoom=11&tags=gym"
+    },
+    {
+      "id": "epassi-fit-hyrox",
+      "title": "Hyrox training together at No Limits",
+      "permanent": true,
+      "place": "Barmbek-Nord · epassi",
+      "tags": [
+        "epassi",
+        "fitness",
+        "gym",
+        "training",
+        "workout",
+        "sport",
+        "hyrox",
+        "challenge"
+      ],
+      "url": "https://epassi.de/studio-finden?lat=53.57&lng=10&zoom=11&tags=gym"
+    },
+    {
+      "id": "epassi-fit-sportundspa",
+      "title": "Sport and spa in Bramfeld",
+      "permanent": true,
+      "place": "Bramfeld · epassi",
+      "tags": [
+        "epassi",
+        "fitness",
+        "gym",
+        "training",
+        "workout",
+        "sport",
+        "spa",
+        "sauna",
+        "wellness"
+      ],
+      "url": "https://epassi.de/studio-finden?lat=53.57&lng=10&zoom=11&tags=gym"
+    },
+    {
+      "id": "epassi-fit-jumphouse",
+      "title": "Jump around at the JUMP House trampoline park",
+      "permanent": true,
+      "place": "Stellingen · epassi",
+      "tags": [
+        "epassi",
+        "fitness",
+        "gym",
+        "training",
+        "workout",
+        "sport",
+        "trampoline",
+        "trampolin",
+        "fun",
+        "spass",
+        "indoor"
+      ],
+      "url": "https://epassi.de/studio-finden?lat=53.57&lng=10&zoom=11&tags=gym"
+    },
+    {
+      "id": "epassi-fit-cyco",
+      "title": "Indoor cycling class at CYCO",
+      "permanent": true,
+      "place": "Rotherbaum · epassi",
+      "tags": [
+        "epassi",
+        "fitness",
+        "gym",
+        "training",
+        "workout",
+        "sport",
+        "cycling",
+        "spinning",
+        "rad",
+        "kurs"
+      ],
+      "url": "https://epassi.de/studio-finden?lat=53.57&lng=10&zoom=11&tags=gym"
+    },
+    {
+      "id": "epassi-fit-hicycle",
+      "title": "Indoor cycling ride at Hicycle",
+      "permanent": true,
+      "place": "Eppendorf · epassi",
+      "tags": [
+        "epassi",
+        "fitness",
+        "gym",
+        "training",
+        "workout",
+        "sport",
+        "cycling",
+        "spinning",
+        "rad",
+        "kurs"
+      ],
+      "url": "https://epassi.de/studio-finden?lat=53.57&lng=10&zoom=11&tags=gym"
+    },
+    {
+      "id": "epassi-fit-orangetheory",
+      "title": "Orangetheory class together",
+      "permanent": true,
+      "place": "Neustadt · epassi",
+      "tags": [
+        "epassi",
+        "fitness",
+        "gym",
+        "training",
+        "workout",
+        "sport",
+        "kurs",
+        "class",
+        "hiit"
+      ],
+      "url": "https://epassi.de/studio-finden?lat=53.57&lng=10&zoom=11&tags=gym"
+    },
+    {
+      "id": "epassi-fit-tayo-indoor",
+      "title": "Power training at Tayo Sport",
+      "permanent": true,
+      "place": "HafenCity · epassi",
+      "tags": [
+        "epassi",
+        "fitness",
+        "gym",
+        "training",
+        "workout",
+        "sport",
+        "kraft",
+        "strength"
+      ],
+      "url": "https://epassi.de/studio-finden?lat=53.57&lng=10&zoom=11&tags=gym"
+    },
+    {
+      "id": "epassi-fit-primetime-hafencity",
+      "title": "Work out together at PRIME TIME HafenCity",
+      "permanent": true,
+      "place": "HafenCity · epassi",
+      "tags": [
+        "epassi",
+        "fitness",
+        "gym",
+        "training",
+        "workout",
+        "sport"
+      ],
+      "url": "https://epassi.de/studio-finden?lat=53.57&lng=10&zoom=11&tags=gym"
+    },
+    {
+      "id": "epassi-fit-sportsclub-city",
+      "title": "Work out together at Sports Club City",
+      "permanent": true,
+      "place": "Neustadt · epassi",
+      "tags": [
+        "epassi",
+        "fitness",
+        "gym",
+        "training",
+        "workout",
+        "sport"
+      ],
+      "url": "https://epassi.de/studio-finden?lat=53.57&lng=10&zoom=11&tags=gym"
+    },
+    {
+      "id": "epassi-fit-urbanheroes",
+      "title": "Training at Urban Heroes",
+      "permanent": true,
+      "place": "Neustadt · epassi",
+      "tags": [
+        "epassi",
+        "fitness",
+        "gym",
+        "training",
+        "workout",
+        "sport",
+        "kurs",
+        "class"
+      ],
+      "url": "https://epassi.de/studio-finden?lat=53.57&lng=10&zoom=11&tags=gym"
+    },
+    {
+      "id": "epassi-fit-wellyou",
+      "title": "Work out together at Wellyou",
+      "permanent": true,
+      "place": "Altona · epassi",
+      "tags": [
+        "epassi",
+        "fitness",
+        "gym",
+        "training",
+        "workout",
+        "sport"
+      ],
+      "url": "https://epassi.de/studio-finden?lat=53.57&lng=10&zoom=11&tags=gym"
     }
   ]
 }
