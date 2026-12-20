@@ -1,628 +1,7 @@
 {
-  "updated": "2026-12-16T08:47:09Z",
+  "updated": "2026-12-20T08:45:17Z",
   "city": "Hamburg",
   "events": [
-    {
-      "id": "hafencity-markt-2026-12-16",
-      "title": "Winter market in HafenCity",
-      "start": "2026-12-16T17:00:00+01:00",
-      "end": "2026-12-16T20:30:00+01:00",
-      "place": "Überseequartier, HafenCity",
-      "url": "https://phototravellers.de/hamburg-weihnachtsmaerkte/",
-      "tags": [
-        "christmas",
-        "weihnachten",
-        "market",
-        "weihnachtsmarkt",
-        "mulled",
-        "glühwein",
-        "harbour",
-        "hafen",
-        "hafencity",
-        "lights"
-      ]
-    },
-    {
-      "id": "kinderchor-petri-2026-12-16",
-      "title": "Candlelit Christmas choir at St. Petri",
-      "start": "2026-12-16T19:30:00+01:00",
-      "place": "Hauptkirche St. Petri, Altstadt",
-      "url": "https://www.hamburg-magazin.de/artikel/weihnachtskonzerte-in-hamburg",
-      "tags": [
-        "concert",
-        "konzert",
-        "music",
-        "musik",
-        "choir",
-        "chor",
-        "christmas",
-        "weihnachten",
-        "church",
-        "kirche",
-        "candlelight",
-        "kerzenlicht"
-      ]
-    },
-    {
-      "id": "bach-resonanz-2026-12-16",
-      "title": "Christmas Oratorio with electric guitar",
-      "start": "2026-12-16T20:00:00+01:00",
-      "place": "Laeiszhalle, Neustadt",
-      "url": "https://www.hamburg-tourism.de/sehen-erleben/veranstaltungen/veranstaltungskalender/ensemble-resonanz-5/",
-      "tags": [
-        "concert",
-        "konzert",
-        "music",
-        "musik",
-        "classical",
-        "klassik",
-        "bach",
-        "christmas",
-        "weihnachten"
-      ]
-    },
-    {
-      "id": "dune-2026-12-17",
-      "title": "Dune: Part Three opens in cinemas",
-      "start": "2026-12-17T00:00:00+01:00",
-      "allDay": true,
-      "place": "Savoy Filmtheater, St. Georg",
-      "url": "https://szene-hamburg.com/veranstaltungen-dezember/",
-      "tags": [
-        "cinema",
-        "kino",
-        "movie",
-        "film",
-        "dune",
-        "scifi",
-        "science",
-        "fiction"
-      ]
-    },
-    {
-      "id": "mkg-design-late-2026-12-17",
-      "title": "Late museum Thursday: Whispering Things design show",
-      "start": "2026-12-17T10:00:00+01:00",
-      "end": "2026-12-17T21:00:00+01:00",
-      "place": "Museum für Kunst und Gewerbe, St. Georg",
-      "url": "https://kunstmeile-hamburg.de/haeuser/museum-fuer-kunst-und-gewerbe-hamburg/ausstellungen/hella-jongerius-whispering-things",
-      "tags": [
-        "museum",
-        "exhibition",
-        "ausstellung",
-        "design",
-        "art",
-        "kunst",
-        "textiles",
-        "textilien",
-        "ceramics",
-        "keramik",
-        "evening",
-        "abend"
-      ]
-    },
-    {
-      "id": "rathausmarkt-2026-12-17",
-      "title": "Historic Christmas market with flying Santa",
-      "start": "2026-12-17T11:00:00+01:00",
-      "end": "2026-12-17T21:00:00+01:00",
-      "place": "Rathausmarkt, Altstadt",
-      "url": "https://www.hamburg.de/tourismus/weihnachten-hamburg/weihnachtsmarkt-hamburg/weihnachtsmarkt-rathausmarkt-301092",
-      "tags": [
-        "christmas",
-        "weihnachten",
-        "market",
-        "weihnachtsmarkt",
-        "mulled",
-        "glühwein",
-        "lights",
-        "lichter",
-        "santa",
-        "weihnachtsmann",
-        "crafts",
-        "kunsthandwerk"
-      ]
-    },
-    {
-      "id": "fleetinsel-2026-12-17",
-      "title": "Christmas market beside historic ships",
-      "start": "2026-12-17T11:00:00+01:00",
-      "end": "2026-12-17T21:00:00+01:00",
-      "place": "Fleetinsel, Neustadt",
-      "url": "https://phototravellers.de/hamburg-weihnachtsmaerkte/",
-      "tags": [
-        "christmas",
-        "weihnachten",
-        "market",
-        "weihnachtsmarkt",
-        "mulled",
-        "glühwein",
-        "lights",
-        "lichter",
-        "ships",
-        "schiffe",
-        "stroll",
-        "bummeln"
-      ]
-    },
-    {
-      "id": "candlelight-disney-2026-12-17",
-      "title": "Disney love songs by candlelight",
-      "start": "2026-12-17T18:00:00+01:00",
-      "end": "2026-12-17T19:00:00+01:00",
-      "place": "Kulturkirche Altona",
-      "url": "https://allevents.in/hamburg/candlelight-disney-love-songs/2700030451794924",
-      "tags": [
-        "concert",
-        "konzert",
-        "music",
-        "musik",
-        "candlelight",
-        "kerzenlicht",
-        "classical",
-        "klassik",
-        "romantic",
-        "romantisch",
-        "disney"
-      ]
-    },
-    {
-      "id": "brass-michel-2026-12-17",
-      "title": "Festive brass concert in the Michel",
-      "start": "2026-12-17T19:30:00+01:00",
-      "place": "Hauptkirche St. Michaelis, Neustadt",
-      "url": "https://www.eventfinder.de/hamburg/veranstaltungen/",
-      "tags": [
-        "concert",
-        "konzert",
-        "music",
-        "musik",
-        "brass",
-        "blechbläser",
-        "christmas",
-        "weihnachten",
-        "church",
-        "kirche",
-        "classical",
-        "klassik"
-      ]
-    },
-    {
-      "id": "gospel-pop-hafencity-2026-12-17",
-      "title": "Gospel-pop Christmas concert",
-      "start": "2026-12-17T20:00:00+01:00",
-      "end": "2026-12-17T22:00:00+01:00",
-      "place": "PIERDREI Hotel, HafenCity",
-      "url": "https://allevents.in/hamburg/sysanli-let-his-light-shine-gospel-pop-christmas-edition/100001994939651199",
-      "tags": [
-        "concert",
-        "konzert",
-        "music",
-        "musik",
-        "gospel",
-        "pop",
-        "christmas",
-        "weihnachten",
-        "live",
-        "hafencity"
-      ]
-    },
-    {
-      "id": "monet-picasso-2026-12-18",
-      "title": "From Monet to Picasso: art exhibition",
-      "start": "2026-12-18T11:00:00+01:00",
-      "end": "2026-12-18T19:00:00+01:00",
-      "place": "Bucerius Kunst Forum, Altstadt",
-      "url": "https://kunstmeile-hamburg.de/haeuser/bucerius-kunst-forum/ausstellungen/von-monet-bis-picasso-juedische-kunstsammler-innen-in-deutschland",
-      "tags": [
-        "museum",
-        "exhibition",
-        "ausstellung",
-        "art",
-        "kunst",
-        "painting",
-        "malerei",
-        "monet",
-        "picasso",
-        "indoor",
-        "drinnen"
-      ]
-    },
-    {
-      "id": "winter-pride-2026-12-18",
-      "title": "Winter Pride: colourful Christmas market",
-      "start": "2026-12-18T13:00:00+01:00",
-      "end": "2026-12-19T00:00:00+01:00",
-      "place": "Lange Reihe, St. Georg",
-      "url": "https://phototravellers.de/hamburg-weihnachtsmaerkte/",
-      "tags": [
-        "christmas",
-        "weihnachten",
-        "market",
-        "weihnachtsmarkt",
-        "mulled",
-        "glühwein",
-        "lights",
-        "lichter",
-        "pride",
-        "queer",
-        "live"
-      ]
-    },
-    {
-      "id": "treudelberg-markt-2026-12-18",
-      "title": "Christmas market with DJ in the Alster valley",
-      "start": "2026-12-18T15:00:00+01:00",
-      "end": "2026-12-18T22:00:00+01:00",
-      "place": "Treudelberg, Lemsahl",
-      "url": "https://www.hamburg.de/tourismus/weihnachten-hamburg/weihnachtsmarkt-hamburg/kleine-weihnachtsmaerkte-hamburg-307632",
-      "tags": [
-        "christmas",
-        "weihnachten",
-        "market",
-        "weihnachtsmarkt",
-        "mulled",
-        "glühwein",
-        "lights",
-        "lichter",
-        "crafts",
-        "kunsthandwerk",
-        "dj",
-        "north"
-      ]
-    },
-    {
-      "id": "stadtparkzauber-2026-12-18",
-      "title": "Curling and cosy Alpine huts in the Stadtpark",
-      "start": "2026-12-18T16:00:00+01:00",
-      "end": "2026-12-18T22:00:00+01:00",
-      "place": "Landhaus Walter, Winterhude",
-      "url": "https://www.hamburg.de/tourismus/weihnachten-hamburg/weihnachtsmarkt-hamburg/kleine-weihnachtsmaerkte-hamburg-307632",
-      "tags": [
-        "curling",
-        "eisstockschießen",
-        "winter",
-        "hut",
-        "hütte",
-        "mulled",
-        "glühwein",
-        "park",
-        "stadtpark",
-        "outdoor",
-        "draußen",
-        "cosy"
-      ]
-    },
-    {
-      "id": "frida-tanztheater-2026-12-18",
-      "title": "Viva la Vida: Frida Kahlo dance theatre",
-      "start": "2026-12-18T19:30:00+01:00",
-      "place": "Kampnagel, Winterhude",
-      "url": "https://www.eventfinder.de/hamburg/veranstaltungen/wochenende/",
-      "tags": [
-        "dance",
-        "tanz",
-        "theatre",
-        "theater",
-        "show",
-        "live",
-        "music",
-        "musik",
-        "frida",
-        "mexican",
-        "mexikanisch"
-      ]
-    },
-    {
-      "id": "jazz-elbphilharmonie-2026-12-18",
-      "title": "Soulful jazz night at the Elbphilharmonie",
-      "start": "2026-12-18T21:00:00+01:00",
-      "end": "2026-12-18T23:00:00+01:00",
-      "place": "Elbphilharmonie, HafenCity",
-      "url": "https://allevents.in/hamburg/gregory-porter-in-hamburg/3300029395243403",
-      "tags": [
-        "concert",
-        "konzert",
-        "music",
-        "musik",
-        "jazz",
-        "soul",
-        "elbphilharmonie",
-        "evening",
-        "abend",
-        "live"
-      ]
-    },
-    {
-      "id": "winterspektakel-2026-12-19",
-      "title": "Winter spectacle: acrobatics, fair and ice rink",
-      "start": "2026-12-19T00:00:00+01:00",
-      "allDay": true,
-      "place": "Kuppel Hamburg, Bahrenfeld",
-      "url": "https://szene-hamburg.com/veranstaltungen-dezember/",
-      "tags": [
-        "ice",
-        "skating",
-        "eislaufen",
-        "schlittschuh",
-        "acrobatics",
-        "artistik",
-        "circus",
-        "zirkus",
-        "fair",
-        "jahrmarkt",
-        "winter"
-      ]
-    },
-    {
-      "id": "flohdom-2026-12-19",
-      "title": "Flea market treasure hunt",
-      "start": "2026-12-19T06:00:00+01:00",
-      "place": "Trabrennbahn, Bahrenfeld",
-      "url": "https://www.hamburg-tourism.de/sehen-erleben/veranstaltungen/veranstaltungskalender/",
-      "tags": [
-        "flea",
-        "flohmarkt",
-        "market",
-        "markt",
-        "vintage",
-        "secondhand",
-        "bargain",
-        "schnäppchen",
-        "outdoor",
-        "draußen",
-        "morning"
-      ]
-    },
-    {
-      "id": "adventsmesse-koppel-2026-12-19",
-      "title": "Handmade gifts at the Koppel 66 Advent fair",
-      "start": "2026-12-19T11:00:00+01:00",
-      "end": "2026-12-19T19:00:00+01:00",
-      "place": "Koppel 66, St. Georg",
-      "url": "https://www.hamburg.de/tourismus/weihnachten-hamburg/weihnachtsmarkt-hamburg/kleine-weihnachtsmaerkte-hamburg-307632",
-      "tags": [
-        "crafts",
-        "kunsthandwerk",
-        "handmade",
-        "handgemacht",
-        "gifts",
-        "geschenke",
-        "christmas",
-        "weihnachten",
-        "design",
-        "market",
-        "markt"
-      ]
-    },
-    {
-      "id": "st-pauli-hertha-2026-12-19",
-      "title": "Football: FC St. Pauli vs Hertha BSC",
-      "start": "2026-12-19T13:00:00+01:00",
-      "place": "Millerntor-Stadion, St. Pauli",
-      "url": "https://www.hamburg-tourism.de/sehen-erleben/veranstaltungen/veranstaltungskalender/fc-st-pauli-herthabsc/",
-      "tags": [
-        "sport",
-        "match",
-        "spiel",
-        "spectator",
-        "zuschauen",
-        "football",
-        "fußball",
-        "soccer",
-        "stadium",
-        "stadion",
-        "pauli"
-      ]
-    },
-    {
-      "id": "weihnachtsparade-2026-12-19",
-      "title": "Christmas parade through the city centre",
-      "start": "2026-12-19T14:00:00+01:00",
-      "place": "Mönckebergstraße, Altstadt",
-      "url": "https://phototravellers.de/hamburg-weihnachtsmaerkte/",
-      "tags": [
-        "christmas",
-        "weihnachten",
-        "parade",
-        "umzug",
-        "street",
-        "straße",
-        "outdoor",
-        "draußen",
-        "free",
-        "kostenlos",
-        "city",
-        "innenstadt"
-      ]
-    },
-    {
-      "id": "bach-michel-1-3-2026-12-19",
-      "title": "Bach's Christmas Oratorio, parts 1-3",
-      "start": "2026-12-19T15:30:00+01:00",
-      "end": "2026-12-19T17:00:00+01:00",
-      "place": "Hauptkirche St. Michaelis, Neustadt",
-      "url": "https://www.hamburg-tourism.de/sehen-erleben/veranstaltungen/veranstaltungskalender/johann-sebastian-bach-weihnachtsoratorium-teile-1-3-2/",
-      "tags": [
-        "concert",
-        "konzert",
-        "music",
-        "musik",
-        "bach",
-        "classical",
-        "klassik",
-        "choir",
-        "chor",
-        "church",
-        "kirche",
-        "christmas"
-      ]
-    },
-    {
-      "id": "santa-pauli-2026-12-19",
-      "title": "Santa Pauli: Christmas market on the Kiez",
-      "start": "2026-12-19T18:00:00+01:00",
-      "end": "2026-12-19T23:00:00+01:00",
-      "place": "Spielbudenplatz, St. Pauli",
-      "url": "https://phototravellers.de/hamburg-weihnachtsmaerkte/",
-      "tags": [
-        "christmas",
-        "weihnachten",
-        "market",
-        "weihnachtsmarkt",
-        "mulled",
-        "glühwein",
-        "kiez",
-        "pauli",
-        "party",
-        "evening"
-      ]
-    },
-    {
-      "id": "bach-michel-4-6-2026-12-19",
-      "title": "Bach's Christmas Oratorio, parts 4-6",
-      "start": "2026-12-19T18:00:00+01:00",
-      "place": "Hauptkirche St. Michaelis, Neustadt",
-      "url": "https://www.hamburg-tourism.de/sehen-erleben/veranstaltungen/veranstaltungskalender/johann-sebastian-bach-weihnachtsoratorium-teile-4-6/",
-      "tags": [
-        "concert",
-        "konzert",
-        "music",
-        "musik",
-        "bach",
-        "classical",
-        "klassik",
-        "choir",
-        "chor",
-        "church",
-        "kirche",
-        "christmas"
-      ]
-    },
-    {
-      "id": "volleyball-dresden-2026-12-19",
-      "title": "Women's volleyball: ETV vs Dresdner SC",
-      "start": "2026-12-19T18:00:00+01:00",
-      "place": "CU-Arena, Neugraben",
-      "url": "https://www.mvp.de/hamburg/veranstaltungen/6-heimspiel-vs-dresdner-sc-cu-arena-hamburg/",
-      "tags": [
-        "sport",
-        "match",
-        "spiel",
-        "spectator",
-        "zuschauen",
-        "volleyball",
-        "bundesliga",
-        "women",
-        "frauen",
-        "indoor",
-        "drinnen"
-      ]
-    },
-    {
-      "id": "candlelight-pink-floyd-2026-12-19",
-      "title": "Pink Floyd by candlelight",
-      "start": "2026-12-19T18:30:00+01:00",
-      "end": "2026-12-19T19:30:00+01:00",
-      "place": "MARKK, Rotherbaum",
-      "url": "https://allevents.in/hamburg/candlelight-tribut-an-pink-floyd/2700030035631425",
-      "tags": [
-        "concert",
-        "konzert",
-        "music",
-        "musik",
-        "candlelight",
-        "kerzenlicht",
-        "classical",
-        "klassik",
-        "romantic",
-        "romantisch",
-        "rock",
-        "museum"
-      ]
-    },
-    {
-      "id": "jacobi-orgel-2026-12-19",
-      "title": "Choral and organ music at St. Jacobi (free)",
-      "start": "2026-12-19T19:00:00+01:00",
-      "end": "2026-12-19T20:00:00+01:00",
-      "place": "Hauptkirche St. Jacobi",
-      "url": "https://www.hamburg-tourism.de/sehen-erleben/veranstaltungen/veranstaltungskalender/30-minuten-orgelmusik-138/",
-      "tags": [
-        "organ",
-        "orgel",
-        "classical",
-        "klassik",
-        "concert",
-        "konzert",
-        "choir",
-        "chor",
-        "church",
-        "kirche",
-        "music",
-        "musik",
-        "free"
-      ]
-    },
-    {
-      "id": "knabenchor-2026-12-19",
-      "title": "Boys' choir Christmas concert",
-      "start": "2026-12-19T19:30:00+01:00",
-      "place": "Laeiszhalle, Neustadt",
-      "url": "https://www.hamburg-tourism.de/sehen-erleben/veranstaltungen/veranstaltungskalender/hamburger-knabenchor/",
-      "tags": [
-        "concert",
-        "konzert",
-        "music",
-        "musik",
-        "choir",
-        "chor",
-        "classical",
-        "klassik",
-        "christmas",
-        "weihnachten",
-        "evening",
-        "abend"
-      ]
-    },
-    {
-      "id": "retro-party-2026-12-19",
-      "title": "Retro hits party",
-      "start": "2026-12-19T20:00:00+01:00",
-      "end": "2026-12-20T02:00:00+01:00",
-      "place": "Spielbudenplatz, St. Pauli",
-      "url": "https://szene-hamburg.com/veranstaltungen-dezember/",
-      "tags": [
-        "party",
-        "dance",
-        "dancing",
-        "tanzen",
-        "retro",
-        "music",
-        "musik",
-        "disco",
-        "nineties"
-      ]
-    },
-    {
-      "id": "handball-gummersbach-2026-12-19",
-      "title": "Handball: Hamburg vs Gummersbach",
-      "start": "2026-12-19T20:00:00+01:00",
-      "place": "Barclays Arena, Bahrenfeld",
-      "url": "https://www.hamburg-tourism.de/sehen-erleben/veranstaltungen/veranstaltungskalender/handball-club-hamburg-2/",
-      "tags": [
-        "sport",
-        "match",
-        "spiel",
-        "spectator",
-        "zuschauen",
-        "handball",
-        "bundesliga",
-        "arena",
-        "indoor",
-        "drinnen"
-      ]
-    },
     {
       "id": "winterspektakel-2026-12-20",
       "title": "Winter spectacle: acrobatics, fair and ice rink",
@@ -645,44 +24,282 @@
       ]
     },
     {
-      "id": "fischmarkt-tour-2026-12-20",
-      "title": "Early-bird tour from St. Pauli to the Fish Market",
-      "start": "2026-12-20T05:00:00+01:00",
-      "place": "U-Bahn St. Pauli",
-      "url": "https://www.hamburg-tourism.de/sehen-erleben/veranstaltungen/veranstaltungskalender/sonntagmorgen-spezial-zum-fischmarkt/",
+      "id": "weihnachtsoratorium-michel-2026-12-20",
+      "title": "Bach's Christmas Oratorio at the Michel",
+      "start": "2026-12-20T00:00:00+01:00",
+      "allDay": true,
+      "place": "St. Michaelis, Neustadt",
+      "url": "https://www.mvp.de/hamburg/veranstaltungen/j-s-bach-weihnachtsoratorium-i-iii-hamburg/",
+      "tags": [
+        "concert",
+        "konzert",
+        "music",
+        "musik",
+        "classical",
+        "klassik",
+        "choir",
+        "chor",
+        "church",
+        "kirche",
+        "christmas",
+        "weihnachten"
+      ]
+    },
+    {
+      "id": "frida-kampnagel-2026-12-20",
+      "title": "Dance tribute to Frida Kahlo",
+      "start": "2026-12-20T00:00:00+01:00",
+      "allDay": true,
+      "end": "2026-12-27T23:59:00+01:00",
+      "place": "Kampnagel, Winterhude",
+      "url": "https://www.mvp.de/hamburg/veranstaltungen/viva-la-vida-a-tribute-to-frida-kahlo-kampnagel-k6-hamburg/",
+      "tags": [
+        "dance",
+        "tanz",
+        "theatre",
+        "theater",
+        "mexican",
+        "mexikanisch",
+        "art",
+        "kunst",
+        "music",
+        "musik",
+        "international"
+      ]
+    },
+    {
+      "id": "palazzo-2026-12-20",
+      "title": "Dinner show in the mirror tent",
+      "start": "2026-12-20T00:00:00+01:00",
+      "allDay": true,
+      "end": "2026-12-28T23:59:00+01:00",
+      "place": "Spiegelpalast, Hammerbrook",
+      "url": "https://www.mvp.de/hamburg/veranstaltungen/cornelia-poletto-palazzo-spiegelpalast-hamburg/",
+      "tags": [
+        "food",
+        "essen",
+        "dinner",
+        "abendessen",
+        "show",
+        "variety",
+        "varieté",
+        "romantic",
+        "romantisch",
+        "date",
+        "evening"
+      ]
+    },
+    {
+      "id": "lichterfahrt-2026-12-20",
+      "title": "Harbour lights boat cruise",
+      "start": "2026-12-20T00:00:00+01:00",
+      "allDay": true,
+      "end": "2026-12-28T23:59:00+01:00",
+      "place": "Landungsbrücken, St. Pauli",
+      "url": "https://www.mvp.de/hamburg/veranstaltungen/grosse-lichterfahrt-schiff-hamburg/",
+      "tags": [
+        "boat",
+        "schiff",
+        "harbour",
+        "hafen",
+        "lights",
+        "lichter",
+        "evening",
+        "abend",
+        "romantic",
+        "romantisch",
+        "elbe"
+      ]
+    },
+    {
+      "id": "aurora-planetarium-2026-12-20",
+      "title": "Northern lights show at the Planetarium",
+      "start": "2026-12-20T00:00:00+01:00",
+      "allDay": true,
+      "end": "2026-12-28T23:59:00+01:00",
+      "place": "Planetarium, Winterhude",
+      "url": "https://www.mvp.de/hamburg/veranstaltungen/aurora-im-reich-des-polarlichts-planetarium-hamburg/",
+      "tags": [
+        "planetarium",
+        "aurora",
+        "polarlicht",
+        "stars",
+        "sterne",
+        "nature",
+        "natur",
+        "stadtpark",
+        "indoor",
+        "drinnen"
+      ]
+    },
+    {
+      "id": "imagine-dragons-planetarium-2026-12-20",
+      "title": "Rock music journey under the dome",
+      "start": "2026-12-20T00:00:00+01:00",
+      "allDay": true,
+      "end": "2026-12-26T23:59:00+01:00",
+      "place": "Planetarium, Winterhude",
+      "url": "https://www.mvp.de/hamburg/veranstaltungen/imagine-dragons-dimensional-voyager-planetarium-hamburg/",
+      "tags": [
+        "music",
+        "musik",
+        "rock",
+        "planetarium",
+        "show",
+        "stars",
+        "sterne",
+        "stadtpark",
+        "indoor",
+        "drinnen"
+      ]
+    },
+    {
+      "id": "bucerius-sammler-2026-12-20",
+      "title": "Exhibition: Jewish art collectors",
+      "start": "2026-12-20T00:00:00+01:00",
+      "allDay": true,
+      "end": "2026-12-28T23:59:00+01:00",
+      "place": "Bucerius Kunst Forum, Altstadt",
+      "url": "https://www.mvp.de/hamburg/veranstaltungen/juedische-kunstsammler-innen-bucerius-kunst-forum-hamburg/",
+      "tags": [
+        "art",
+        "kunst",
+        "exhibition",
+        "ausstellung",
+        "museum",
+        "history",
+        "geschichte",
+        "jewish",
+        "jüdisch",
+        "indoor",
+        "drinnen"
+      ]
+    },
+    {
+      "id": "xfood-schanze-2026-12-20",
+      "title": "Culinary walking tour of the Schanze",
+      "start": "2026-12-20T00:00:00+01:00",
+      "allDay": true,
+      "end": "2026-12-28T23:59:00+01:00",
+      "place": "Sternschanze",
+      "url": "https://www.mvp.de/hamburg/veranstaltungen/xfood-tour-sternschanze-kulinarisch-hamburg/",
+      "tags": [
+        "food",
+        "essen",
+        "tour",
+        "führung",
+        "walk",
+        "spaziergang",
+        "tasting",
+        "verkostung",
+        "schanze",
+        "international"
+      ]
+    },
+    {
+      "id": "elphi-plaza-english-2026-12-20",
+      "title": "Elbphilharmonie Plaza tour in English",
+      "start": "2026-12-20T00:00:00+01:00",
+      "allDay": true,
+      "end": "2026-12-27T23:59:00+01:00",
+      "place": "U Baumwall, HafenCity",
+      "url": "https://www.mvp.de/hamburg/veranstaltungen/elphi-plaza-tour-in-englisch-u-bahn-station-baumwall-u3-hamburg/",
+      "tags": [
+        "tour",
+        "führung",
+        "english",
+        "englisch",
+        "elbphilharmonie",
+        "view",
+        "aussicht",
+        "harbour",
+        "hafen",
+        "architecture",
+        "architektur"
+      ]
+    },
+    {
+      "id": "jahresrueckblick-2026-12-20",
+      "title": "Satirical review of the year on a theatre ship",
+      "start": "2026-12-20T00:00:00+01:00",
+      "allDay": true,
+      "end": "2026-12-28T23:59:00+01:00",
+      "place": "Theaterschiff, Nikolaifleet",
+      "url": "https://www.mvp.de/hamburg/veranstaltungen/besser-als-befuerchtet-der-satirische-jahresrueckblick-2026-hamburg/",
+      "tags": [
+        "comedy",
+        "kabarett",
+        "satire",
+        "satire",
+        "theatre",
+        "theater",
+        "boat",
+        "schiff",
+        "year",
+        "jahresrückblick"
+      ]
+    },
+    {
+      "id": "koloniale-spuren-2026-12-20",
+      "title": "Walking tour: Hamburg's colonial traces",
+      "start": "2026-12-20T00:00:00+01:00",
+      "allDay": true,
+      "end": "2026-12-27T23:59:00+01:00",
+      "place": "Ehem. Hauptzollamt, Speicherstadt",
+      "url": "https://www.mvp.de/hamburg/veranstaltungen/hamburg-s-koloniale-spuren-entdecken/",
       "tags": [
         "tour",
         "führung",
         "walk",
         "spaziergang",
-        "fish",
-        "fischmarkt",
-        "pauli",
-        "morning",
-        "frühmorgens",
-        "harbour",
-        "hafen"
+        "history",
+        "geschichte",
+        "colonial",
+        "kolonial",
+        "speicherstadt",
+        "outdoor"
       ]
     },
     {
-      "id": "fischmarkt-2026-12-20",
-      "title": "Early morning at the Fish Market",
-      "start": "2026-12-20T07:00:00+01:00",
-      "place": "Fischmarkt, Altona",
-      "url": "https://www.hamburg-tourism.de/sehen-erleben/veranstaltungen/veranstaltungskalender/",
+      "id": "hansa-variete-2026-12-20",
+      "title": "Classic variety show at the Hansa-Theater",
+      "start": "2026-12-20T00:00:00+01:00",
+      "allDay": true,
+      "end": "2026-12-28T23:59:00+01:00",
+      "place": "Hansa-Theater, St. Georg",
+      "url": "https://www.mvp.de/hamburg/veranstaltungen/variete-im-hansa-theater-hansa-theatersaal-hamburg/",
       "tags": [
-        "fish",
-        "fisch",
+        "variety",
+        "varieté",
+        "acrobatics",
+        "artistik",
+        "show",
+        "theatre",
+        "theater",
+        "vintage",
+        "nostalgie",
+        "evening",
+        "abend"
+      ]
+    },
+    {
+      "id": "winterwald-2026-12-20",
+      "title": "Winter forest Christmas market by Mönckebergstraße",
+      "start": "2026-12-20T11:00:00+01:00",
+      "end": "2026-12-20T21:00:00+01:00",
+      "place": "Gerhart-Hauptmann-Platz, Altstadt",
+      "url": "https://www.hamburg-tourism.de/sehen-erleben/veranstaltungen/veranstaltungskalender/weihnachtsmarkt-winterwald-rund-um-die-moenckebergstrasse/",
+      "tags": [
+        "christmas",
+        "weihnachten",
         "market",
-        "markt",
-        "breakfast",
-        "frühstück",
-        "morning",
-        "harbour",
-        "hafen",
-        "elbe",
-        "food",
-        "essen"
+        "weihnachtsmarkt",
+        "mulled",
+        "glühwein",
+        "lights",
+        "lichter",
+        "city",
+        "innenstadt"
       ]
     },
     {
@@ -704,6 +321,26 @@
         "museum",
         "indoor",
         "drinnen"
+      ]
+    },
+    {
+      "id": "historisches-weihnachten-2026-12-20",
+      "title": "Historic Christmas walk through St. Pauli",
+      "start": "2026-12-20T14:00:00+01:00",
+      "end": "2026-12-20T16:00:00+01:00",
+      "place": "Park Fiction (Antonipark), St. Pauli",
+      "url": "https://www.hamburg-tourism.de/sehen-erleben/veranstaltungen/veranstaltungskalender/historisches-weihnachten-in-hamburg/",
+      "tags": [
+        "tour",
+        "führung",
+        "walk",
+        "spaziergang",
+        "history",
+        "geschichte",
+        "christmas",
+        "weihnachten",
+        "pauli",
+        "outdoor"
       ]
     },
     {
@@ -745,6 +382,133 @@
         "weihnachten",
         "church",
         "kirche"
+      ]
+    },
+    {
+      "id": "jazz-cotton-club-2026-12-21",
+      "title": "Trad jazz night at the Cotton Club",
+      "start": "2026-12-21T00:00:00+01:00",
+      "allDay": true,
+      "place": "Cotton Club, Neustadt",
+      "url": "https://www.mvp.de/hamburg/veranstaltungen/papa-tom-s-lamentation-jazzband/",
+      "tags": [
+        "jazz",
+        "music",
+        "musik",
+        "concert",
+        "konzert",
+        "live",
+        "club",
+        "bar",
+        "drinks",
+        "drinks",
+        "night",
+        "abend"
+      ]
+    },
+    {
+      "id": "solstice-dance-2026-12-21",
+      "title": "Winter solstice ecstatic dance",
+      "start": "2026-12-21T00:00:00+01:00",
+      "allDay": true,
+      "place": "Haus Eimsbüttel, Eimsbüttel",
+      "url": "https://www.mvp.de/hamburg/veranstaltungen/winter-solstice-celebration-ecstatic-dance-events/",
+      "tags": [
+        "dance",
+        "tanzen",
+        "solstice",
+        "wintersonnenwende",
+        "music",
+        "musik",
+        "movement",
+        "bewegung",
+        "indoor",
+        "drinnen"
+      ]
+    },
+    {
+      "id": "piano-recital-elbphilharmonie-2026-12-21",
+      "title": "Piano recital in the Elbphilharmonie's small hall",
+      "start": "2026-12-21T00:00:00+01:00",
+      "allDay": true,
+      "place": "Elbphilharmonie, HafenCity",
+      "url": "https://www.mvp.de/hamburg/veranstaltungen/klavierabend-paulius-andersson-elbphilharmonie-kleiner-saal/",
+      "tags": [
+        "concert",
+        "konzert",
+        "music",
+        "musik",
+        "classical",
+        "klassik",
+        "piano",
+        "klavier",
+        "elbphilharmonie",
+        "indoor",
+        "drinnen"
+      ]
+    },
+    {
+      "id": "lalelu-2026-12-21",
+      "title": "A cappella comedy Christmas show",
+      "start": "2026-12-21T00:00:00+01:00",
+      "allDay": true,
+      "place": "Alma Hoppes Lustspielhaus, Eppendorf",
+      "url": "https://www.mvp.de/hamburg/veranstaltungen/lalelu-a-cappella-comedy-weihnachten-mit-lalelu-hamburg/",
+      "tags": [
+        "comedy",
+        "kabarett",
+        "music",
+        "musik",
+        "a-cappella",
+        "singing",
+        "gesang",
+        "christmas",
+        "weihnachten",
+        "theatre",
+        "theater"
+      ]
+    },
+    {
+      "id": "hidden-shakespeare-2026-12-21",
+      "title": "Improv Shakespeare night at Schmidt Theater",
+      "start": "2026-12-21T00:00:00+01:00",
+      "allDay": true,
+      "end": "2026-12-22T23:59:00+01:00",
+      "place": "Schmidt Theater, St. Pauli",
+      "url": "https://www.mvp.de/hamburg/veranstaltungen/hidden-shakespeare-schmidt-theater-hamburg/",
+      "tags": [
+        "comedy",
+        "komödie",
+        "improv",
+        "improtheater",
+        "theatre",
+        "theater",
+        "shakespeare",
+        "laugh",
+        "lachen",
+        "pauli"
+      ]
+    },
+    {
+      "id": "barbiere-2026-12-21",
+      "title": "The Barber of Seville at the State Opera",
+      "start": "2026-12-21T00:00:00+01:00",
+      "allDay": true,
+      "end": "2026-12-28T23:59:00+01:00",
+      "place": "Staatsoper, Neustadt",
+      "url": "https://www.mvp.de/hamburg/veranstaltungen/il-barbiere-di-siviglia-hamburgische-staatsoper-grosses-haus/",
+      "tags": [
+        "opera",
+        "oper",
+        "music",
+        "musik",
+        "classical",
+        "klassik",
+        "rossini",
+        "comedy",
+        "komödie",
+        "evening",
+        "abend"
       ]
     },
     {
@@ -809,6 +573,135 @@
         "theater",
         "low-german",
         "plattdeutsch"
+      ]
+    },
+    {
+      "id": "marienvesper-michel-2026-12-22",
+      "title": "Monteverdi's Vespers at the Michel",
+      "start": "2026-12-22T00:00:00+01:00",
+      "allDay": true,
+      "place": "St. Michaelis, Neustadt",
+      "url": "https://www.mvp.de/hamburg/veranstaltungen/claudio-monteverdi-marienvesper-hamburg/",
+      "tags": [
+        "concert",
+        "konzert",
+        "music",
+        "musik",
+        "classical",
+        "klassik",
+        "baroque",
+        "barock",
+        "church",
+        "kirche",
+        "choir",
+        "chor"
+      ]
+    },
+    {
+      "id": "english-comedy-2026-12-22",
+      "title": "English-language comedy grand slam",
+      "start": "2026-12-22T00:00:00+01:00",
+      "allDay": true,
+      "place": "Indra, St. Pauli",
+      "url": "https://www.mvp.de/hamburg/veranstaltungen/english-comedy-grand-slam-indra-hamburg/",
+      "tags": [
+        "comedy",
+        "stand-up",
+        "english",
+        "englisch",
+        "laugh",
+        "lachen",
+        "club",
+        "night",
+        "abend",
+        "pauli"
+      ]
+    },
+    {
+      "id": "stern-bethlehem-2026-12-22",
+      "title": "Star of Bethlehem show under the planetarium dome",
+      "start": "2026-12-22T00:00:00+01:00",
+      "allDay": true,
+      "place": "Planetarium, Winterhude",
+      "url": "https://www.mvp.de/hamburg/veranstaltungen/der-stern-von-bethlehem/",
+      "tags": [
+        "planetarium",
+        "stars",
+        "sterne",
+        "astronomy",
+        "astronomie",
+        "christmas",
+        "weihnachten",
+        "stadtpark",
+        "indoor",
+        "drinnen"
+      ]
+    },
+    {
+      "id": "comedian-harmonists-2026-12-22",
+      "title": "1920s close-harmony songs for Christmas",
+      "start": "2026-12-22T00:00:00+01:00",
+      "allDay": true,
+      "end": "2026-12-23T23:59:00+01:00",
+      "place": "Komödie Winterhuder Fährhaus, Winterhude",
+      "url": "https://www.mvp.de/hamburg/veranstaltungen/berlin-comedian-harmonists-wunder-gibt-es-immer-wieder/",
+      "tags": [
+        "music",
+        "musik",
+        "concert",
+        "konzert",
+        "vintage",
+        "nostalgie",
+        "singing",
+        "gesang",
+        "christmas",
+        "weihnachten",
+        "theatre",
+        "theater"
+      ]
+    },
+    {
+      "id": "nussknacker-2026-12-22",
+      "title": "The Nutcracker ballet at the State Opera",
+      "start": "2026-12-22T00:00:00+01:00",
+      "allDay": true,
+      "end": "2026-12-27T23:59:00+01:00",
+      "place": "Staatsoper, Neustadt",
+      "url": "https://www.mvp.de/hamburg/veranstaltungen/ballett-der-nussknacker-hamburgische-staatsoper-grosses-haus/",
+      "tags": [
+        "ballet",
+        "ballett",
+        "dance",
+        "tanz",
+        "classical",
+        "klassik",
+        "christmas",
+        "weihnachten",
+        "opera",
+        "oper",
+        "romantic",
+        "romantisch"
+      ]
+    },
+    {
+      "id": "heisse-ecke-2026-12-22",
+      "title": "Christmas at the Heiße Ecke musical",
+      "start": "2026-12-22T00:00:00+01:00",
+      "allDay": true,
+      "end": "2026-12-26T23:59:00+01:00",
+      "place": "Schmidts Tivoli, St. Pauli",
+      "url": "https://www.mvp.de/hamburg/veranstaltungen/weihnachten-in-der-heissen-ecke-schmidts-tivoli-hamburg/",
+      "tags": [
+        "musical",
+        "theatre",
+        "theater",
+        "music",
+        "musik",
+        "christmas",
+        "weihnachten",
+        "pauli",
+        "reeperbahn",
+        "comedy"
       ]
     },
     {
@@ -915,6 +808,89 @@
         "weihnachten",
         "music",
         "musik"
+      ]
+    },
+    {
+      "id": "wandsbek-winterzauber-2026-12-25",
+      "title": "Christmas Day at Wandsbek's winter village",
+      "start": "2026-12-25T14:00:00+01:00",
+      "place": "Wandsbeker Marktplatz, Wandsbek",
+      "url": "https://www.hamburg-tourism.de/sehen-erleben/veranstaltungen/veranstaltungskalender/wandsbeker-winterzauber/",
+      "tags": [
+        "ice",
+        "skating",
+        "eislaufen",
+        "christmas",
+        "weihnachten",
+        "winter",
+        "mulled",
+        "glühwein",
+        "market",
+        "markt",
+        "holiday",
+        "feiertag"
+      ]
+    },
+    {
+      "id": "hafencity-markt-2026-12-27",
+      "title": "Between-the-holidays stroll at the HafenCity market",
+      "start": "2026-12-27T12:00:00+01:00",
+      "end": "2026-12-27T20:30:00+01:00",
+      "place": "Überseequartier, HafenCity",
+      "url": "https://phototravellers.de/hamburg-weihnachtsmaerkte/",
+      "tags": [
+        "christmas",
+        "weihnachten",
+        "market",
+        "weihnachtsmarkt",
+        "mulled",
+        "glühwein",
+        "lights",
+        "lichter",
+        "harbour",
+        "hafen"
+      ]
+    },
+    {
+      "id": "bergedorf-markt-2026-12-28",
+      "title": "Scandinavian Christmas market at Bergedorf Castle",
+      "start": "2026-12-28T11:00:00+01:00",
+      "end": "2026-12-28T21:00:00+01:00",
+      "place": "Bergedorfer Schloss, Bergedorf",
+      "url": "https://phototravellers.de/hamburg-weihnachtsmaerkte/",
+      "tags": [
+        "christmas",
+        "weihnachten",
+        "market",
+        "weihnachtsmarkt",
+        "mulled",
+        "glühwein",
+        "lights",
+        "lichter",
+        "scandinavian",
+        "skandinavisch",
+        "castle",
+        "schloss"
+      ]
+    },
+    {
+      "id": "eppendorf-markt-2026-12-28",
+      "title": "Late-December mulled wine in Eppendorf",
+      "start": "2026-12-28T11:00:00+01:00",
+      "end": "2026-12-28T21:00:00+01:00",
+      "place": "Marie-Jonas-Platz, Eppendorf",
+      "url": "https://phototravellers.de/hamburg-weihnachtsmaerkte/",
+      "tags": [
+        "christmas",
+        "weihnachten",
+        "market",
+        "weihnachtsmarkt",
+        "mulled",
+        "glühwein",
+        "lights",
+        "lichter",
+        "cosy",
+        "gemütlich"
       ]
     },
     {
